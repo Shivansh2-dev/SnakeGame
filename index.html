@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#dcefe7">
+  <title>Snake Club</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.90.0/dist/phaser.min.js" defer></script>
+  <script src="https://unpkg.com/lucide@latest" defer></script>
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Snake Club home"><span class="brand-mark"><i data-lucide="move-up-right"></i></span><span>SNAKE<span class="brand-dot">.</span>CLUB</span></a>
+      <div class="topbar-right"><span class="online-dot"></span> YOUR LITTLE ARCADE <span class="topbar-number">NO. 001</span></div>
+    </header>
+
+    <main class="main-layout">
+      <section class="game-area" aria-label="Snake game">
+        <div class="game-heading">
+          <div><p class="eyebrow"><span></span> THE CLASSIC, REIMAGINED</p><h1>Snake <span>game.</span></h1><p class="subtitle">A little nostalgia. A lot of snacks.</p></div>
+          <div class="heading-stamp"><i data-lucide="sparkles"></i><span>GOOD<br>GAME!</span></div>
+        </div>
+
+        <div class="board-frame">
+          <div class="board-top"><div><span class="live-dot"></span> <span id="status-label">READY TO PLAY</span></div><span>LEVEL 01 <span class="board-divider">/</span> CLASSIC</span></div>
+          <div class="board-wrap" id="board-wrap">
+            <div id="game" aria-label="Snake game board"></div>
+            <div class="overlay" id="overlay">
+              <div class="overlay-icon"><i data-lucide="zap"></i></div>
+              <p class="overlay-kicker" id="overlay-kicker">LET'S GET MOVING</p>
+              <h2 id="overlay-title">Ready, player?</h2>
+              <p id="overlay-description">Grab a snack. Grow your snake.<br>Try not to eat your tail.</p>
+              <button class="primary-button" id="start-button"><span>Start game</span><i data-lucide="arrow-up-right"></i></button>
+            </div>
+          </div>
+          <div class="board-bottom"><span><i data-lucide="sparkle"></i> EAT. GROW. REPEAT.</span><span>MADE FOR PLAY <span class="heart">♥</span></span></div>
+        </div>
+        <div class="below-board"><span><span class="tiny-square"></span> A LITTLE BREAK, WELL PLAYED.</span><span>EST. RIGHT NOW</span></div>
+      </section>
+
+      <aside class="sidebar" aria-label="Game information and controls">
+        <div class="side-heading"><span>YOUR GAME</span><span>✳</span></div>
+        <div class="score-grid">
+          <div class="score-card"><span class="score-label">SCORE <i data-lucide="arrow-up-right"></i></span><strong id="score">00</strong><span class="score-caption">Looking good!</span></div>
+          <div class="score-card best-card"><span class="score-label">BEST <i data-lucide="trophy"></i></span><strong id="best">00</strong><span class="score-caption">Personal record</span></div>
+        </div>
+        <div class="side-section speed-section"><div class="section-title"><span>THE PACE</span><span>01 — 03</span></div><h2>Pick your speed</h2><div class="speed-control" role="group" aria-label="Game speed"><button class="speed-button" data-speed="chill">Chill</button><button class="speed-button active" data-speed="classic" aria-pressed="true">Classic</button><button class="speed-button" data-speed="fast">Fast</button></div></div>
+        <div class="side-section controls-section"><div class="section-title"><span>THE CONTROLS</span><span>↗</span></div><h2>Make your moves</h2><p>Use your arrow keys or WASD to steer.</p><div class="keyboard" aria-label="On-screen direction controls"><button class="key up" data-direction="up" aria-label="Move up"><i data-lucide="arrow-up"></i></button><button class="key left" data-direction="left" aria-label="Move left"><i data-lucide="arrow-left"></i></button><button class="key down" data-direction="down" aria-label="Move down"><i data-lucide="arrow-down"></i></button><button class="key right" data-direction="right" aria-label="Move right"><i data-lucide="arrow-right"></i></button></div><p class="control-note"><i data-lucide="hand"></i> On mobile? Swipe or tap the arrows.</p></div>
+        <div class="side-actions"><button id="pause-button" class="outline-button" disabled><i data-lucide="pause"></i><span>Pause game</span></button><button id="restart-button" class="icon-button" title="Restart game" aria-label="Restart game"><i data-lucide="rotate-ccw"></i></button></div>
+        <div class="sidebar-footer"><span>TAKE A BREAK. HAVE SOME FUN.</span><span>:) </span></div>
+      </aside>
+    </main>
+    <footer class="page-footer"><span>© SNAKE CLUB</span><span>GOOD TIMES, ONE BITE AT A TIME.</span><span>PLAY MORE ↗</span></footer>
+  </div>
+</body>
+</html>
